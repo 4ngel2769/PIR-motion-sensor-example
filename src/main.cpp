@@ -1,3 +1,10 @@
+// Pins used:
+// (from left to right on the back of the PIR sensor board)
+// GND -> GND
+// SIG -> GPIO16
+// VCC -> 3.3V / 5V
+
+
 #include <Arduino.h>
 
 const uint8_t PIR_PIN = 16;

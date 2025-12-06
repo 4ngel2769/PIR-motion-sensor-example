@@ -4,6 +4,8 @@
 // SIG -> GPIO16
 // VCC -> 3.3V / 5V
 
+// This code does not require any additional libraries
+
 
 #include <Arduino.h>
 
